@@ -1,0 +1,86 @@
+[
+  {
+    "name": "web",
+    "serviceAccount": "web",
+    "automountServiceAccountToken": false,
+    "containers": [
+      {
+        "name": "web",
+        "image": "docker.io/library/week-4-web:v3",
+        "resources": {
+          "limits": {
+            "cpu": "500m",
+            "memory": "256Mi"
+          },
+          "requests": {
+            "cpu": "50m",
+            "memory": "64Mi"
+          }
+        },
+        "securityContext": {
+          "allowPrivilegeEscalation": false,
+          "capabilities": {
+            "drop": [
+              "ALL"
+            ]
+          },
+          "privileged": false,
+          "readOnlyRootFilesystem": false,
+          "runAsNonRoot": false
+        }
+      }
+    ],
+    "initContainers": []
+  },
+  {
+    "name": "db",
+    "serviceAccount": null,
+    "automountServiceAccountToken": true,
+    "containers": [
+      {
+        "name": "db",
+        "image": "postgres:16",
+        "resources": {
+          "limits": {
+            "cpu": "500m",
+            "memory": "512Mi"
+          },
+          "requests": {
+            "cpu": "100m",
+            "memory": "128Mi"
+          }
+        },
+        "securityContext": {
+          "allowPrivilegeEscalation": false,
+          "privileged": false,
+          "readOnlyRootFilesystem": false,
+          "runAsGroup": 999,
+          "runAsNonRoot": true,
+          "runAsUser": 999
+        }
+      }
+    ],
+    "initContainers": [
+      {
+        "name": "db-permissions",
+        "resources": {
+          "limits": {
+            "cpu": "100m",
+            "memory": "32Mi"
+          },
+          "requests": {
+            "cpu": "50m",
+            "memory": "16Mi"
+          }
+        },
+        "securityContext": {
+          "allowPrivilegeEscalation": false,
+          "privileged": false,
+          "readOnlyRootFilesystem": false,
+          "runAsNonRoot": false,
+          "runAsUser": 0
+        }
+      }
+    ]
+  }
+]

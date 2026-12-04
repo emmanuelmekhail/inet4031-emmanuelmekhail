@@ -1,0 +1,56 @@
+[
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/week11-before-scans/lynis-before.log",
+    "StartLine": 3755,
+    "EndLine": 3755,
+    "Commit": "7d7ac6a03cc8679607867bce054464e7ac97b387",
+    "Fingerprint": "7d7ac6a03cc8679607867bce054464e7ac97b387:capstone/cybersecurity-governance/evidence/week11-before-scans/lynis-before.log:sourcegraph-access-token:3755"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/week11-before-scans/lynis-before.log",
+    "StartLine": 3763,
+    "EndLine": 3763,
+    "Commit": "7d7ac6a03cc8679607867bce054464e7ac97b387",
+    "Fingerprint": "7d7ac6a03cc8679607867bce054464e7ac97b387:capstone/cybersecurity-governance/evidence/week11-before-scans/lynis-before.log:sourcegraph-access-token:3763"
+  },
+  {
+    "RuleID": "generic-api-key",
+    "Description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+    "File": "capstone/cybersecurity-governance/evidence/week12-after-scans/trivy-image-after.json",
+    "StartLine": 64,
+    "EndLine": 64,
+    "Commit": "92810c68670b3a70bbbaa1b6b7a43c8067e74a4d",
+    "Fingerprint": "92810c68670b3a70bbbaa1b6b7a43c8067e74a4d:capstone/cybersecurity-governance/evidence/week12-after-scans/trivy-image-after.json:generic-api-key:64"
+  },
+  {
+    "RuleID": "generic-api-key",
+    "Description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+    "File": "capstone/cybersecurity-governance/evidence/week12-after-scans/trivy-image-after.json",
+    "StartLine": 157,
+    "EndLine": 157,
+    "Commit": "92810c68670b3a70bbbaa1b6b7a43c8067e74a4d",
+    "Fingerprint": "92810c68670b3a70bbbaa1b6b7a43c8067e74a4d:capstone/cybersecurity-governance/evidence/week12-after-scans/trivy-image-after.json:generic-api-key:157"
+  },
+  {
+    "RuleID": "generic-api-key",
+    "Description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+    "File": "capstone/cybersecurity-governance/evidence/week11-before-scans/trivy-image-before.json",
+    "StartLine": 64,
+    "EndLine": 64,
+    "Commit": "7d7ac6a03cc8679607867bce054464e7ac97b387",
+    "Fingerprint": "7d7ac6a03cc8679607867bce054464e7ac97b387:capstone/cybersecurity-governance/evidence/week11-before-scans/trivy-image-before.json:generic-api-key:64"
+  },
+  {
+    "RuleID": "generic-api-key",
+    "Description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+    "File": "capstone/cybersecurity-governance/evidence/week11-before-scans/trivy-image-before.json",
+    "StartLine": 151,
+    "EndLine": 151,
+    "Commit": "7d7ac6a03cc8679607867bce054464e7ac97b387",
+    "Fingerprint": "7d7ac6a03cc8679607867bce054464e7ac97b387:capstone/cybersecurity-governance/evidence/week11-before-scans/trivy-image-before.json:generic-api-key:151"
+  }
+]

@@ -1,0 +1,4 @@
+Web pod to database pod: Connection allowed.
+Unauthorized pod in default: Connection denied by timeout or refusal.
+Unauthorized pod in monitoring: Connection denied by timeout or refusal.
+Retest reason: Initial unauthorized connections were refused rather than timed out.
