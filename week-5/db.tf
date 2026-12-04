@@ -40,10 +40,39 @@ resource "kubernetes_deployment_v1" "db" {
       }
 
       spec {
+        init_container {
+          name  = "db-permissions"
+          image = "postgres:16"
+
+          command = ["sh", "-c", "chown -R postgres:postgres /var/lib/postgresql/data && chmod 700 /var/lib/postgresql/data"]
+
+          security_context {
+            allow_privilege_escalation = false
+            run_as_user                = 0
+          }
+
+          volume_mount {
+            name       = "db-data"
+            mount_path = "/var/lib/postgresql/data"
+          }
+
+          resources {
+            requests = {
+              cpu    = "50m"
+              memory = "16Mi"
+            }
+            limits = {
+              cpu    = "100m"
+              memory = "32Mi"
+            }
+          }
+        }
+
         container {
           name    = "db"
           image   = "postgres:16"
-          command = ["sh", "-c", "ulimit -n 65536 && exec docker-entrypoint.sh postgres -c shared_preload_libraries=pg_stat_statements"]
+          command = ["docker-entrypoint.sh"]
+          args    = ["postgres", "-c", "shared_preload_libraries=pg_stat_statements"]
 
           port {
             container_port = 5432
@@ -51,6 +80,9 @@ resource "kubernetes_deployment_v1" "db" {
 
           security_context {
             allow_privilege_escalation = false
+            run_as_user                = 999
+            run_as_group               = 999
+            run_as_non_root            = true
           }
 
           env_from {
