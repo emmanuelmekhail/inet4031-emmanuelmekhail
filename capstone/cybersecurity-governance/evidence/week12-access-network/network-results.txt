@@ -1,0 +1,26 @@
+Date: 2026-12-04T21:36:09+00:00
+Database IP: 10.43.139.35
+
+TEST 1: Authorized web pod
+Expected: ALLOWED
+Actual: ALLOWED
+Result: PASS
+
+TEST 2: Unauthorized same-namespace pod
+Namespace: default
+Expected: BLOCKED_TIMEOUT
+pod/capstone-db-test-1796420169 created
+Actual: container "capstone-db-test-1796420169" in pod "capstone-db-test-1796420169" is waiting to start: ContainerCreating
+container "capstone-db-test-1796420169" in pod "capstone-db-test-1796420169" is waiting to start: ContainerCreating
+ERROR: [Errno 111] Connection refused
+Result: FAIL
+pod "capstone-db-test-1796420169" deleted from default namespace
+
+TEST 3: Unauthorized cross-namespace pod
+Namespace: monitoring
+Expected: BLOCKED_TIMEOUT
+pod/capstone-db-test-1796420174 created
+Actual: container "capstone-db-test-1796420174" in pod "capstone-db-test-1796420174" is waiting to start: ContainerCreating
+ERROR: [Errno 111] Connection refused
+Result: FAIL
+pod "capstone-db-test-1796420174" deleted from monitoring namespace

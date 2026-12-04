@@ -1,0 +1,9 @@
+Namespace|ServiceAccount|Action|Resource|Expected
+default|web|get|secrets|no
+default|web|list|pods|no
+default|web|create|pods|no
+default|web|delete|deployments|no
+monitoring|prometheus-server|list|pods|yes
+monitoring|prometheus-server|list|services|yes
+monitoring|prometheus-server|list|endpoints|yes
+monitoring|prometheus-server|get|secrets|no
