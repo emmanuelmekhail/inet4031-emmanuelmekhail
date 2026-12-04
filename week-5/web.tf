@@ -1,3 +1,11 @@
+resource "kubernetes_service_account_v1" "web" {
+  metadata {
+    name = "web"
+  }
+
+  automount_service_account_token = false
+}
+
 resource "kubernetes_deployment_v1" "web" {
   metadata {
     name   = "web"
@@ -17,6 +25,9 @@ resource "kubernetes_deployment_v1" "web" {
       }
 
       spec {
+        service_account_name            = kubernetes_service_account_v1.web.metadata[0].name
+        automount_service_account_token = false
+
         security_context {
           run_as_non_root = true
           run_as_user     = "10001"
@@ -25,7 +36,7 @@ resource "kubernetes_deployment_v1" "web" {
 
         container {
           name              = "web"
-          image             = "docker.io/library/week-4-web:v2"
+          image             = "docker.io/library/week-4-web:v3"
           image_pull_policy = "IfNotPresent"
 
           port {
