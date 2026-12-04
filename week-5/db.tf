@@ -41,12 +41,16 @@ resource "kubernetes_deployment_v1" "db" {
 
       spec {
         container {
-          name  = "db"
-          image = "postgres:16"
-          args  = ["postgres", "-c", "shared_preload_libraries=pg_stat_statements"]
+          name    = "db"
+          image   = "postgres:16"
+          command = ["sh", "-c", "ulimit -n 65536 && exec docker-entrypoint.sh postgres -c shared_preload_libraries=pg_stat_statements"]
 
           port {
             container_port = 5432
+          }
+
+          security_context {
+            allow_privilege_escalation = false
           }
 
           env_from {
