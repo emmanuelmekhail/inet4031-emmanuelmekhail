@@ -1,0 +1,2 @@
+unconfined
+APPARMOR_SIGNAL_PASS

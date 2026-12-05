@@ -1,0 +1,15 @@
+2026-12-05T23:07:54+00:00
+7.0.0-44-generic
+k3s version v1.36.4+k3s1 (4dedb15b)
+go version go1.26.7
+cri-containerd.apparmor.d//&unconfined (enforce)
+Dec 05 23:07:23 emanvm kernel: audit: type=1400 audit(1796512043.714:1100): apparmor="DENIED" operation="signal" class="signal" profile="cri-containerd.apparmor.d" pid=4285 comm="postgres" requested_mask="send" denied_mask="send" signal=urg peer="cri-containerd.apparmor.d//&unconfined"
+Dec 05 23:07:27 emanvm kernel: audit: type=1400 audit(1796512047.789:1103): apparmor="DENIED" operation="signal" class="signal" profile="cri-containerd.apparmor.d" pid=4285 comm="postgres" requested_mask="send" denied_mask="send" signal=urg peer="cri-containerd.apparmor.d//&unconfined"
+Dec 05 23:07:30 emanvm kernel: audit: type=1400 audit(1796512050.101:1106): apparmor="DENIED" operation="ptrace" class="ptrace" profile="cri-containerd.apparmor.d" pid=7303 comm="cat" requested_mask="read" denied_mask="read" peer="cri-containerd.apparmor.d//&unconfined"
+Dec 05 23:07:32 emanvm kernel: audit: type=1400 audit(1796512052.792:1109): apparmor="DENIED" operation="signal" class="signal" profile="cri-containerd.apparmor.d" pid=4285 comm="postgres" requested_mask="send" denied_mask="send" signal=urg peer="cri-containerd.apparmor.d//&unconfined"
+Dec 05 23:07:34 emanvm kernel: audit: type=1400 audit(1796512054.162:1110): apparmor="DENIED" operation="signal" class="signal" profile="cri-containerd.apparmor.d" pid=3378 comm="local-path-prov" requested_mask="send" denied_mask="send" signal=urg peer="cri-containerd.apparmor.d//&unconfined"
+Dec 05 23:07:37 emanvm kernel: audit: type=1400 audit(1796512057.806:1113): apparmor="DENIED" operation="signal" class="signal" profile="cri-containerd.apparmor.d" pid=4285 comm="postgres" requested_mask="send" denied_mask="send" signal=urg peer="cri-containerd.apparmor.d//&unconfined"
+Dec 05 23:07:42 emanvm kernel: audit: type=1400 audit(1796512062.791:1116): apparmor="DENIED" operation="signal" class="signal" profile="cri-containerd.apparmor.d" pid=4285 comm="postgres" requested_mask="send" denied_mask="send" signal=urg peer="cri-containerd.apparmor.d//&unconfined"
+Dec 05 23:07:48 emanvm kernel: audit: type=1400 audit(1796512068.591:1119): apparmor="DENIED" operation="signal" class="signal" profile="cri-containerd.apparmor.d" pid=4285 comm="postgres" requested_mask="send" denied_mask="send" signal=urg peer="cri-containerd.apparmor.d//&unconfined"
+Dec 05 23:07:52 emanvm kernel: audit: type=1400 audit(1796512072.792:1122): apparmor="DENIED" operation="signal" class="signal" profile="cri-containerd.apparmor.d" pid=4285 comm="postgres" requested_mask="send" denied_mask="send" signal=urg peer="cri-containerd.apparmor.d//&unconfined"
+Dec 05 23:07:55 emanvm kernel: audit: type=1400 audit(1796512075.220:1125): apparmor="DENIED" operation="ptrace" class="ptrace" profile="cri-containerd.apparmor.d" pid=7478 comm="cat" requested_mask="read" denied_mask="read" peer="cri-containerd.apparmor.d//&unconfined"
