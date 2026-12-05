@@ -37,6 +37,11 @@ resource "kubernetes_deployment_v1" "db" {
     template {
       metadata {
         labels = { app = "db" }
+
+        # Temporary compatibility exception for containerd AppArmor issue #14485.
+        annotations = {
+          "container.apparmor.security.beta.kubernetes.io/db" = "unconfined"
+        }
       }
 
       spec {
