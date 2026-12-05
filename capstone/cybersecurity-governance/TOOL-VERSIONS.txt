@@ -1,17 +1,34 @@
-=== TRIVY ===
+]633;E;date -Iseconds;87ae7011-9d4a-4ea8-99a6-f32147b69543]633;C2026-12-05T23:39:02+00:00
 Version: 0.76.2
-=== GITLEAKS ===
+Vulnerability DB:
+  Version: 2
+  UpdatedAt: 2026-12-05 19:07:50.970129189 +0000 UTC
+  NextUpdate: 2026-12-06 19:07:50.970128958 +0000 UTC
+  DownloadedAt: 2026-12-05 23:26:48.769341979 +0000 UTC
+Check Bundle:
+  Digest: sha256:b591e9190cff4aa4e385b1a25bccfd9ecf178d3c77fd194e1410b7ce7e1df058
+  DownloadedAt: 2026-12-05 23:26:56.638000816 +0000 UTC
 8.30.1
-=== KUBE-SCORE ===
 kube-score version: 1.20.0, commit: 81371e9f53b633bec69423fc298295bd71bd869a, built: 2025-04-28T16:54:40Z
-=== CHECKOV ===
 3.4.6
-=== KUBECTL ===
 Client Version: v1.36.4+k3s1
 Kustomize Version: v5.8.1
-=== JQ ===
 jq-1.8.1
-=== GIT ===
 git version 2.53.0
-=== LYNIS ===
+
+
+[1;31mWarning[0m: [1;37mPID file exists, probably another Lynis process is running.[0m
+------------------------------------------------------------------------------
+If you are unsure if another Lynis process is running currently, you are advised
+to stop the current process and check the process list first. If you cancelled
+a previous instance (by using CTRL+C), you can ignore this message.
+
+You are advised to check for temporary files after program completion.
+------------------------------------------------------------------------------
+
+[1;33mNote: [1;37mCancelling the program can leave temporary files behind[0m
 3.1.6
+OpenTofu v1.13.1
+on linux_amd64
+k3s version v1.36.4+k3s1 (4dedb15b)
+go version go1.26.7

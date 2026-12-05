@@ -1,7 +1,7 @@
 id,area,control,test,expected,status,evidence
 C-01,Image,Web image has no fixable CRITICAL vulnerabilities,Count fixable CRITICAL findings in remediated image,0 fixable CRITICAL findings,Pass,evidence/week12-after-scans/image-scan-comparison.json
-C-02,Repo,No unresolved secrets exist in Git history,Run full-history Gitleaks scan with redaction,0 unresolved findings,Pass,evidence/gitleaks-triage.md
-C-03,Kubernetes workload,Web container enforces non-root execution,Inspect web Deployment security context,runAsNonRoot true and runAsUser 10001,Fail,evidence/week12-access-network/workload-controls.json
+C-02,Repo,No unresolved secrets exist in Git history,Run full-history Gitleaks scan with redaction,0 unresolved findings,Pass,evidence/gitleaks-final-triage.md
+C-03,Kubernetes workload,Web container enforces non-root execution,Inspect web Deployment security context,runAsNonRoot true and runAsUser 10001,Pass,evidence/week12-access-network/web-nonroot-after.txt
 C-04,Kubernetes workload,Web and database containers enforce resource limits,Inspect workload resource specifications,CPU and memory requests and limits defined,Pass,evidence/week12-access-network/workload-controls.json
 C-05,RBAC,Web uses a dedicated ServiceAccount without an auto-mounted token,Inspect web Deployment and ServiceAccount,Dedicated web account with token automount disabled,Pass,evidence/week12-access-network/workload-controls.json
 C-06,Network,Database ingress restricts access to permitted pod labels,Test authorized and unauthorized database connections,Authorized traffic allowed and unauthorized traffic blocked,Pass,evidence/week12-access-network/network-retest-results.txt
