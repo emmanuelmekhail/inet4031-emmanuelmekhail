@@ -1,0 +1,9 @@
+2026-12-05T23:24:37+00:00
+NAME                           READY   STATUS    RESTARTS         AGE
+db-649bd58fb8-t47bf            1/1     Running   0                5m31s
+db-exporter-5bd684db7b-sw57v   1/1     Running   7 (23m ago)      30d
+web-779f7d975f-4nvvv           1/1     Running   14 (6m56s ago)   24h
+/var/run/postgresql:5432 - accepting connections
+unconfined
+kernel.apparmor_restrict_unprivileged_unconfined = 1
+{"status":"ok"}

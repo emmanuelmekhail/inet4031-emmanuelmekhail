@@ -1,0 +1,8 @@
+2026-12-04T23:17:00+00:00
+{"runAsGroup":10001,"runAsNonRoot":true,"runAsUser":10001}
+{"allowPrivilegeEscalation":false,"capabilities":{"drop":["ALL"]},"privileged":false,"readOnlyRootFilesystem":false,"runAsNonRoot":true}
+uid=10001 gid=10001 groups=10001
+NAME                           READY   STATUS    RESTARTS       AGE
+db-567b4bb674-ghpnf            1/1     Running   0              110m
+db-exporter-5bd684db7b-sw57v   1/1     Running   5 (162m ago)   29d
+web-779f7d975f-4nvvv           1/1     Running   0              2m13s
