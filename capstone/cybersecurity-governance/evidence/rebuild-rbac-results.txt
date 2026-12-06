@@ -1,0 +1,9 @@
+2026-12-06T00:48:52+00:00
+default:web | get | secrets | no | no | PASS
+default:web | list | pods | no | no | PASS
+default:web | create | pods | no | no | PASS
+default:web | delete | deployments | no | no | PASS
+monitoring:prometheus-server | list | pods | yes | yes | PASS
+monitoring:prometheus-server | list | services | yes | yes | PASS
+monitoring:prometheus-server | list | endpoints | yes | yes | PASS
+monitoring:prometheus-server | get | secrets | no | no | PASS

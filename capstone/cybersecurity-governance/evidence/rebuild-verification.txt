@@ -1,0 +1,19 @@
+2026-12-06T00:45:31+00:00
+emanvm-rebuild
+03ef9eb
+NAME             STATUS   ROLES           AGE   VERSION
+emanvm-rebuild   Ready    control-plane   13m   v1.36.4+k3s1
+NAME                           READY   STATUS    RESTARTS   AGE
+db-649bd58fb8-65v4n            1/1     Running   0          5m33s
+db-exporter-5bd684db7b-f5mqz   1/1     Running   0          4m37s
+web-779f7d975f-98zbh           1/1     Running   0          4m37s
+NAME                                             READY   STATUS    RESTARTS   AGE
+prometheus-kube-state-metrics-86f6b846bf-s6zf7   1/1     Running   0          4m4s
+prometheus-prometheus-node-exporter-rccdz        1/1     Running   0          4m4s
+prometheus-server-6944b769c9-x8zgg               2/2     Running   0          4m4s
+uid=10001 gid=10001 groups=10001
+NAME         POD-SELECTOR   AGE
+db-clients   app=db         5m35s
+no
+{"status":"ok"}
+

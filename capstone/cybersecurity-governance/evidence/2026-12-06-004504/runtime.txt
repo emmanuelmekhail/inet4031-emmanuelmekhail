@@ -1,0 +1,4 @@
+Evidence directory: capstone/cybersecurity-governance/evidence/2026-12-06-004504
+Runtime: 22 seconds
+Execution failures: 0
+Collection result: PASS

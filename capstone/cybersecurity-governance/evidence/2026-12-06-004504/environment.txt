@@ -1,0 +1,16 @@
+2026-12-06T00:45:04+00:00
+03ef9ebea083dfcf5df86165a0039e681851dedb
+NAME             STATUS   ROLES           AGE   VERSION
+emanvm-rebuild   Ready    control-plane   12m   v1.36.4+k3s1
+NAME                           READY   STATUS    RESTARTS   AGE
+db-649bd58fb8-65v4n            1/1     Running   0          5m6s
+db-exporter-5bd684db7b-f5mqz   1/1     Running   0          4m10s
+web-779f7d975f-98zbh           1/1     Running   0          4m10s
+NAME                                             READY   STATUS    RESTARTS   AGE
+prometheus-kube-state-metrics-86f6b846bf-s6zf7   1/1     Running   0          3m36s
+prometheus-prometheus-node-exporter-rccdz        1/1     Running   0          3m36s
+prometheus-server-6944b769c9-x8zgg               2/2     Running   0          3m36s
+NAME         POD-SELECTOR   AGE
+db-clients   app=db         5m7s
+NAME   IMAGE                             SA
+web    docker.io/library/week-4-web:v3   web

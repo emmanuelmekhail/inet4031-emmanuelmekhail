@@ -1,0 +1,15 @@
+{
+  "SchemaVersion": 2,
+  "ArtifactName": "week-5",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": ".",
+      "Class": "config",
+      "Type": "terraform",
+      "Vulnerabilities": [],
+      "Misconfigurations": [],
+      "Secrets": []
+    }
+  ]
+}

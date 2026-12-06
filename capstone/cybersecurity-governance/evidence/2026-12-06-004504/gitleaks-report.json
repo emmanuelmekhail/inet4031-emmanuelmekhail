@@ -1,0 +1,326 @@
+[
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json",
+    "StartLine": 8,
+    "EndLine": 8,
+    "Commit": "09bea490a96424422dbd36ce0d12d7abb98c3bbf",
+    "Fingerprint": "09bea490a96424422dbd36ce0d12d7abb98c3bbf:capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json:sourcegraph-access-token:8"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json",
+    "StartLine": 17,
+    "EndLine": 17,
+    "Commit": "09bea490a96424422dbd36ce0d12d7abb98c3bbf",
+    "Fingerprint": "09bea490a96424422dbd36ce0d12d7abb98c3bbf:capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json:sourcegraph-access-token:17"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json",
+    "StartLine": 26,
+    "EndLine": 26,
+    "Commit": "09bea490a96424422dbd36ce0d12d7abb98c3bbf",
+    "Fingerprint": "09bea490a96424422dbd36ce0d12d7abb98c3bbf:capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json:sourcegraph-access-token:26"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json",
+    "StartLine": 35,
+    "EndLine": 35,
+    "Commit": "09bea490a96424422dbd36ce0d12d7abb98c3bbf",
+    "Fingerprint": "09bea490a96424422dbd36ce0d12d7abb98c3bbf:capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json:sourcegraph-access-token:35"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json",
+    "StartLine": 44,
+    "EndLine": 44,
+    "Commit": "09bea490a96424422dbd36ce0d12d7abb98c3bbf",
+    "Fingerprint": "09bea490a96424422dbd36ce0d12d7abb98c3bbf:capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json:sourcegraph-access-token:44"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json",
+    "StartLine": 53,
+    "EndLine": 53,
+    "Commit": "09bea490a96424422dbd36ce0d12d7abb98c3bbf",
+    "Fingerprint": "09bea490a96424422dbd36ce0d12d7abb98c3bbf:capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json:sourcegraph-access-token:53"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json",
+    "StartLine": 62,
+    "EndLine": 62,
+    "Commit": "09bea490a96424422dbd36ce0d12d7abb98c3bbf",
+    "Fingerprint": "09bea490a96424422dbd36ce0d12d7abb98c3bbf:capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json:sourcegraph-access-token:62"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json",
+    "StartLine": 71,
+    "EndLine": 71,
+    "Commit": "09bea490a96424422dbd36ce0d12d7abb98c3bbf",
+    "Fingerprint": "09bea490a96424422dbd36ce0d12d7abb98c3bbf:capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json:sourcegraph-access-token:71"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json",
+    "StartLine": 80,
+    "EndLine": 80,
+    "Commit": "09bea490a96424422dbd36ce0d12d7abb98c3bbf",
+    "Fingerprint": "09bea490a96424422dbd36ce0d12d7abb98c3bbf:capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json:sourcegraph-access-token:80"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json",
+    "StartLine": 89,
+    "EndLine": 89,
+    "Commit": "09bea490a96424422dbd36ce0d12d7abb98c3bbf",
+    "Fingerprint": "09bea490a96424422dbd36ce0d12d7abb98c3bbf:capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json:sourcegraph-access-token:89"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json",
+    "StartLine": 98,
+    "EndLine": 98,
+    "Commit": "09bea490a96424422dbd36ce0d12d7abb98c3bbf",
+    "Fingerprint": "09bea490a96424422dbd36ce0d12d7abb98c3bbf:capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json:sourcegraph-access-token:98"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json",
+    "StartLine": 107,
+    "EndLine": 107,
+    "Commit": "09bea490a96424422dbd36ce0d12d7abb98c3bbf",
+    "Fingerprint": "09bea490a96424422dbd36ce0d12d7abb98c3bbf:capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json:sourcegraph-access-token:107"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json",
+    "StartLine": 116,
+    "EndLine": 116,
+    "Commit": "09bea490a96424422dbd36ce0d12d7abb98c3bbf",
+    "Fingerprint": "09bea490a96424422dbd36ce0d12d7abb98c3bbf:capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json:sourcegraph-access-token:116"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json",
+    "StartLine": 125,
+    "EndLine": 125,
+    "Commit": "09bea490a96424422dbd36ce0d12d7abb98c3bbf",
+    "Fingerprint": "09bea490a96424422dbd36ce0d12d7abb98c3bbf:capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json:sourcegraph-access-token:125"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json",
+    "StartLine": 134,
+    "EndLine": 134,
+    "Commit": "09bea490a96424422dbd36ce0d12d7abb98c3bbf",
+    "Fingerprint": "09bea490a96424422dbd36ce0d12d7abb98c3bbf:capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json:sourcegraph-access-token:134"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json",
+    "StartLine": 143,
+    "EndLine": 143,
+    "Commit": "09bea490a96424422dbd36ce0d12d7abb98c3bbf",
+    "Fingerprint": "09bea490a96424422dbd36ce0d12d7abb98c3bbf:capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json:sourcegraph-access-token:143"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json",
+    "StartLine": 152,
+    "EndLine": 152,
+    "Commit": "09bea490a96424422dbd36ce0d12d7abb98c3bbf",
+    "Fingerprint": "09bea490a96424422dbd36ce0d12d7abb98c3bbf:capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json:sourcegraph-access-token:152"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json",
+    "StartLine": 161,
+    "EndLine": 161,
+    "Commit": "09bea490a96424422dbd36ce0d12d7abb98c3bbf",
+    "Fingerprint": "09bea490a96424422dbd36ce0d12d7abb98c3bbf:capstone/cybersecurity-governance/evidence/2026-12-05-233804/gitleaks-report.json:sourcegraph-access-token:161"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/gitleaks-triage.md",
+    "StartLine": 8,
+    "EndLine": 8,
+    "Commit": "d36ecb70ba9963d026e415b084ad0131e0a351e3",
+    "Fingerprint": "d36ecb70ba9963d026e415b084ad0131e0a351e3:capstone/cybersecurity-governance/evidence/gitleaks-triage.md:sourcegraph-access-token:8"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/gitleaks-triage.md",
+    "StartLine": 9,
+    "EndLine": 9,
+    "Commit": "d36ecb70ba9963d026e415b084ad0131e0a351e3",
+    "Fingerprint": "d36ecb70ba9963d026e415b084ad0131e0a351e3:capstone/cybersecurity-governance/evidence/gitleaks-triage.md:sourcegraph-access-token:9"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/gitleaks-triage.md",
+    "StartLine": 10,
+    "EndLine": 10,
+    "Commit": "d36ecb70ba9963d026e415b084ad0131e0a351e3",
+    "Fingerprint": "d36ecb70ba9963d026e415b084ad0131e0a351e3:capstone/cybersecurity-governance/evidence/gitleaks-triage.md:sourcegraph-access-token:10"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/gitleaks-triage.md",
+    "StartLine": 11,
+    "EndLine": 11,
+    "Commit": "d36ecb70ba9963d026e415b084ad0131e0a351e3",
+    "Fingerprint": "d36ecb70ba9963d026e415b084ad0131e0a351e3:capstone/cybersecurity-governance/evidence/gitleaks-triage.md:sourcegraph-access-token:11"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/gitleaks-triage.md",
+    "StartLine": 12,
+    "EndLine": 12,
+    "Commit": "d36ecb70ba9963d026e415b084ad0131e0a351e3",
+    "Fingerprint": "d36ecb70ba9963d026e415b084ad0131e0a351e3:capstone/cybersecurity-governance/evidence/gitleaks-triage.md:sourcegraph-access-token:12"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/gitleaks-triage.md",
+    "StartLine": 13,
+    "EndLine": 13,
+    "Commit": "d36ecb70ba9963d026e415b084ad0131e0a351e3",
+    "Fingerprint": "d36ecb70ba9963d026e415b084ad0131e0a351e3:capstone/cybersecurity-governance/evidence/gitleaks-triage.md:sourcegraph-access-token:13"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/gitleaks-report.json",
+    "StartLine": 8,
+    "EndLine": 8,
+    "Commit": "d36ecb70ba9963d026e415b084ad0131e0a351e3",
+    "Fingerprint": "d36ecb70ba9963d026e415b084ad0131e0a351e3:capstone/cybersecurity-governance/evidence/gitleaks-report.json:sourcegraph-access-token:8"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/gitleaks-report.json",
+    "StartLine": 17,
+    "EndLine": 17,
+    "Commit": "d36ecb70ba9963d026e415b084ad0131e0a351e3",
+    "Fingerprint": "d36ecb70ba9963d026e415b084ad0131e0a351e3:capstone/cybersecurity-governance/evidence/gitleaks-report.json:sourcegraph-access-token:17"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/gitleaks-report.json",
+    "StartLine": 26,
+    "EndLine": 26,
+    "Commit": "d36ecb70ba9963d026e415b084ad0131e0a351e3",
+    "Fingerprint": "d36ecb70ba9963d026e415b084ad0131e0a351e3:capstone/cybersecurity-governance/evidence/gitleaks-report.json:sourcegraph-access-token:26"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/gitleaks-report.json",
+    "StartLine": 35,
+    "EndLine": 35,
+    "Commit": "d36ecb70ba9963d026e415b084ad0131e0a351e3",
+    "Fingerprint": "d36ecb70ba9963d026e415b084ad0131e0a351e3:capstone/cybersecurity-governance/evidence/gitleaks-report.json:sourcegraph-access-token:35"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/gitleaks-report.json",
+    "StartLine": 44,
+    "EndLine": 44,
+    "Commit": "d36ecb70ba9963d026e415b084ad0131e0a351e3",
+    "Fingerprint": "d36ecb70ba9963d026e415b084ad0131e0a351e3:capstone/cybersecurity-governance/evidence/gitleaks-report.json:sourcegraph-access-token:44"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/gitleaks-report.json",
+    "StartLine": 53,
+    "EndLine": 53,
+    "Commit": "d36ecb70ba9963d026e415b084ad0131e0a351e3",
+    "Fingerprint": "d36ecb70ba9963d026e415b084ad0131e0a351e3:capstone/cybersecurity-governance/evidence/gitleaks-report.json:sourcegraph-access-token:53"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/week11-before-scans/lynis-before.log",
+    "StartLine": 3755,
+    "EndLine": 3755,
+    "Commit": "7d7ac6a03cc8679607867bce054464e7ac97b387",
+    "Fingerprint": "7d7ac6a03cc8679607867bce054464e7ac97b387:capstone/cybersecurity-governance/evidence/week11-before-scans/lynis-before.log:sourcegraph-access-token:3755"
+  },
+  {
+    "RuleID": "sourcegraph-access-token",
+    "Description": "Sourcegraph is a code search and navigation engine.",
+    "File": "capstone/cybersecurity-governance/evidence/week11-before-scans/lynis-before.log",
+    "StartLine": 3763,
+    "EndLine": 3763,
+    "Commit": "7d7ac6a03cc8679607867bce054464e7ac97b387",
+    "Fingerprint": "7d7ac6a03cc8679607867bce054464e7ac97b387:capstone/cybersecurity-governance/evidence/week11-before-scans/lynis-before.log:sourcegraph-access-token:3763"
+  },
+  {
+    "RuleID": "generic-api-key",
+    "Description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+    "File": "capstone/cybersecurity-governance/evidence/week12-after-scans/trivy-image-after.json",
+    "StartLine": 64,
+    "EndLine": 64,
+    "Commit": "92810c68670b3a70bbbaa1b6b7a43c8067e74a4d",
+    "Fingerprint": "92810c68670b3a70bbbaa1b6b7a43c8067e74a4d:capstone/cybersecurity-governance/evidence/week12-after-scans/trivy-image-after.json:generic-api-key:64"
+  },
+  {
+    "RuleID": "generic-api-key",
+    "Description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+    "File": "capstone/cybersecurity-governance/evidence/week12-after-scans/trivy-image-after.json",
+    "StartLine": 157,
+    "EndLine": 157,
+    "Commit": "92810c68670b3a70bbbaa1b6b7a43c8067e74a4d",
+    "Fingerprint": "92810c68670b3a70bbbaa1b6b7a43c8067e74a4d:capstone/cybersecurity-governance/evidence/week12-after-scans/trivy-image-after.json:generic-api-key:157"
+  },
+  {
+    "RuleID": "generic-api-key",
+    "Description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+    "File": "capstone/cybersecurity-governance/evidence/week11-before-scans/trivy-image-before.json",
+    "StartLine": 64,
+    "EndLine": 64,
+    "Commit": "7d7ac6a03cc8679607867bce054464e7ac97b387",
+    "Fingerprint": "7d7ac6a03cc8679607867bce054464e7ac97b387:capstone/cybersecurity-governance/evidence/week11-before-scans/trivy-image-before.json:generic-api-key:64"
+  },
+  {
+    "RuleID": "generic-api-key",
+    "Description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+    "File": "capstone/cybersecurity-governance/evidence/week11-before-scans/trivy-image-before.json",
+    "StartLine": 151,
+    "EndLine": 151,
+    "Commit": "7d7ac6a03cc8679607867bce054464e7ac97b387",
+    "Fingerprint": "7d7ac6a03cc8679607867bce054464e7ac97b387:capstone/cybersecurity-governance/evidence/week11-before-scans/trivy-image-before.json:generic-api-key:151"
+  }
+]
