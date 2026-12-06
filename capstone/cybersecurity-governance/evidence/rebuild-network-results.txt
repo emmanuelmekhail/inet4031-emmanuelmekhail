@@ -1,0 +1,13 @@
+2026-12-06T00:49:52+00:00
+Authorized web pod - Expected: ALLOWED
+ALLOWED
+Unauthorized pod in default - Expected: BLOCKED
+pod/rebuild-nettest-1796518195 created
+pod/rebuild-nettest-1796518195 condition met
+BLOCKED
+pod "rebuild-nettest-1796518195" deleted from default namespace
+Unauthorized pod in monitoring - Expected: BLOCKED
+pod/rebuild-nettest-1796518203 created
+pod/rebuild-nettest-1796518203 condition met
+BLOCKED
+pod "rebuild-nettest-1796518203" deleted from monitoring namespace

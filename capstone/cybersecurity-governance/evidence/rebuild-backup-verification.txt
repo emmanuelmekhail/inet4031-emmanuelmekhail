@@ -1,0 +1,13 @@
+2026-12-06T00:52:11+00:00
+emanvm-rebuild
+PATH=/usr/local/bin:/usr/bin:/bin
+KUBECONFIG=/home/emmanuelmekhail/.kube/config
+*/2 * * * * /home/emmanuelmekhail/inet4031-emmanuelmekhail/week-7/deploy.sh >> /home/emmanuelmekhail/deploy.log 2>&1
+*/5 * * * * /home/emmanuelmekhail/inet4031-emmanuelmekhail/week-9/backup.sh >> /home/emmanuelmekhail/backup.log 2>&1
+-rw------- 1 emmanuelmekhail emmanuelmekhail 4.3K Dec  6 00:51 /home/emmanuelmekhail/backups/original-rebuild.dump
+NAME                           READY   STATUS    RESTARTS   AGE
+db-649bd58fb8-65v4n            1/1     Running   0          12m
+db-exporter-5bd684db7b-f5mqz   1/1     Running   0          11m
+web-779f7d975f-98zbh           1/1     Running   0          11m
+{"status":"ok"}
+

@@ -77,3 +77,21 @@ each evidence collection run.
 
 Investigate new findings and document their treatment.
 Accepted risks require documented owner approval.
+
+## Fresh VM Rebuild Lessons
+
+After installing Docker, refresh the user's Docker group membership.
+
+After installing k3s, copy its kubeconfig to ~/.kube/config with
+permissions of 600 and export KUBECONFIG="$HOME/.kube/config".
+
+Populate all four variables in terraform.tfvars: postgres_user,
+postgres_password, postgres_db and flask_secret_key. Replace every
+placeholder with an appropriate value and keep the file private.
+
+Download the initial Trivy vulnerability database before measuring
+the evidence collection runtime:
+
+    trivy image --download-db-only
+
+See REBUILD-GAPS.md for the verified rebuild results.

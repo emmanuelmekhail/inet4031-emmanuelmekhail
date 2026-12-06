@@ -1,0 +1,8 @@
+Scan	Exit code	Execution status
+trivy-image	0	COMPLETED
+trivy-config	0	COMPLETED
+trivy-fs	0	COMPLETED
+gitleaks	42	COMPLETED
+checkov	1	COMPLETED
+live-manifests	0	COMPLETED
+kube-score	1	COMPLETED

@@ -1,0 +1,161 @@
+[
+  {
+    "check_type": "terraform",
+    "summary": {
+      "passed": 67,
+      "failed": 24,
+      "skipped": 0,
+      "parsing_errors": 0,
+      "resource_count": 11,
+      "checkov_version": "3.4.6"
+    },
+    "results": {
+      "failed_checks": [
+        {
+          "check_id": "CKV_K8S_21",
+          "check_name": "The default namespace should not be used",
+          "file_path": "/config.tf",
+          "resource": "kubernetes_config_map_v1.app_config"
+        },
+        {
+          "check_id": "CKV_K8S_21",
+          "check_name": "The default namespace should not be used",
+          "file_path": "/config.tf",
+          "resource": "kubernetes_secret_v1.app_secrets"
+        },
+        {
+          "check_id": "CKV_K8S_21",
+          "check_name": "The default namespace should not be used",
+          "file_path": "/db.tf",
+          "resource": "kubernetes_deployment_v1.db"
+        },
+        {
+          "check_id": "CKV_K8S_8",
+          "check_name": "Liveness Probe Should be Configured",
+          "file_path": "/db.tf",
+          "resource": "kubernetes_deployment_v1.db"
+        },
+        {
+          "check_id": "CKV_K8S_15",
+          "check_name": "Image Pull Policy should be Always",
+          "file_path": "/db.tf",
+          "resource": "kubernetes_deployment_v1.db"
+        },
+        {
+          "check_id": "CKV_K8S_35",
+          "check_name": "Prefer using secrets as files over secrets as environment variables",
+          "file_path": "/db.tf",
+          "resource": "kubernetes_deployment_v1.db"
+        },
+        {
+          "check_id": "CKV_K8S_28",
+          "check_name": "Minimize the admission of containers with the NET_RAW capability",
+          "file_path": "/db.tf",
+          "resource": "kubernetes_deployment_v1.db"
+        },
+        {
+          "check_id": "CKV_K8S_43",
+          "check_name": "Image should use digest",
+          "file_path": "/db.tf",
+          "resource": "kubernetes_deployment_v1.db"
+        },
+        {
+          "check_id": "CKV_K8S_22",
+          "check_name": "Use read-only filesystem for containers where possible",
+          "file_path": "/db.tf",
+          "resource": "kubernetes_deployment_v1.db"
+        },
+        {
+          "check_id": "CKV_K8S_21",
+          "check_name": "The default namespace should not be used",
+          "file_path": "/db.tf",
+          "resource": "kubernetes_service_v1.db"
+        },
+        {
+          "check_id": "CKV_K8S_21",
+          "check_name": "The default namespace should not be used",
+          "file_path": "/exporter.tf",
+          "resource": "kubernetes_deployment_v1.db_exporter"
+        },
+        {
+          "check_id": "CKV_K8S_8",
+          "check_name": "Liveness Probe Should be Configured",
+          "file_path": "/exporter.tf",
+          "resource": "kubernetes_deployment_v1.db_exporter"
+        },
+        {
+          "check_id": "CKV_K8S_15",
+          "check_name": "Image Pull Policy should be Always",
+          "file_path": "/exporter.tf",
+          "resource": "kubernetes_deployment_v1.db_exporter"
+        },
+        {
+          "check_id": "CKV_K8S_43",
+          "check_name": "Image should use digest",
+          "file_path": "/exporter.tf",
+          "resource": "kubernetes_deployment_v1.db_exporter"
+        },
+        {
+          "check_id": "CKV_K8S_22",
+          "check_name": "Use read-only filesystem for containers where possible",
+          "file_path": "/exporter.tf",
+          "resource": "kubernetes_deployment_v1.db_exporter"
+        },
+        {
+          "check_id": "CKV_K8S_21",
+          "check_name": "The default namespace should not be used",
+          "file_path": "/exporter.tf",
+          "resource": "kubernetes_service_v1.db_exporter"
+        },
+        {
+          "check_id": "CKV_K8S_21",
+          "check_name": "The default namespace should not be used",
+          "file_path": "/web.tf",
+          "resource": "kubernetes_service_account_v1.web"
+        },
+        {
+          "check_id": "CKV_K8S_21",
+          "check_name": "The default namespace should not be used",
+          "file_path": "/web.tf",
+          "resource": "kubernetes_deployment_v1.web"
+        },
+        {
+          "check_id": "CKV_K8S_8",
+          "check_name": "Liveness Probe Should be Configured",
+          "file_path": "/web.tf",
+          "resource": "kubernetes_deployment_v1.web"
+        },
+        {
+          "check_id": "CKV_K8S_15",
+          "check_name": "Image Pull Policy should be Always",
+          "file_path": "/web.tf",
+          "resource": "kubernetes_deployment_v1.web"
+        },
+        {
+          "check_id": "CKV_K8S_35",
+          "check_name": "Prefer using secrets as files over secrets as environment variables",
+          "file_path": "/web.tf",
+          "resource": "kubernetes_deployment_v1.web"
+        },
+        {
+          "check_id": "CKV_K8S_43",
+          "check_name": "Image should use digest",
+          "file_path": "/web.tf",
+          "resource": "kubernetes_deployment_v1.web"
+        },
+        {
+          "check_id": "CKV_K8S_22",
+          "check_name": "Use read-only filesystem for containers where possible",
+          "file_path": "/web.tf",
+          "resource": "kubernetes_deployment_v1.web"
+        },
+        {
+          "check_id": "CKV_K8S_21",
+          "check_name": "The default namespace should not be used",
+          "file_path": "/web.tf",
+          "resource": "kubernetes_service_v1.web"
+        }
+      ]
+    }
+  }
+]

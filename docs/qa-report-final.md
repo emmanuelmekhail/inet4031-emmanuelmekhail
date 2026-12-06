@@ -70,4 +70,4 @@ The temporary database AppArmor exception is documented separately.
 
 Evidence is available under capstone/cybersecurity-governance/evidence/.
 
-The fresh VM rebuild remains pending and is not claimed as passed.
+The fresh VM rebuild succeeded on December 6, 2026 (UTC). Evidence is recorded in the capstone rebuild verification files and REBUILD-GAPS.md.
